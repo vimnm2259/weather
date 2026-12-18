@@ -1,0 +1,205 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071719;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.weather {
+    width: 100%;
+    max-width: 750px;
+    min-height: 1000px;
+    background:
+        linear-gradient(
+            rgba(0, 15, 18, 0.35),
+            rgba(30, 75, 75, 0.65)
+        ),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsMEx1MA9UUlENRHEvPGMj_XYz8I0vEIDu_Hi0M_XJrLUQM6YuQxcPjHw&s=10")
+        center/cover;
+    border: 1px solid #0a0909;
+    overflow: hidden;
+    box-shadow: 0 0 30px #000;
+}
+header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 40px;
+}
+
+.logo {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ddd;
+}
+
+.search {
+    display: flex;
+    border-bottom: 2px solid white;
+    width: 250px;
+}
+
+.search input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+    font-size: 17px;
+    padding: 8px;
+}
+
+.search input::placeholder {
+    color: white;
+}
+
+.search button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.main-weather {
+    display: flex;
+    align-items: center;
+    padding: 150px 40px 100px;
+    gap: 20px;
+}
+
+.temperature {
+    font-size: 140px;
+    font-weight: 300;
+}
+
+.location h1 {
+    font-size: 45px;
+    font-weight: normal;
+}
+
+.location p {
+    font-size: 16px;
+    color: #ddd;
+}
+
+.cloud {
+    font-size: 65px;
+}
+
+.details {
+    background: rgba(150, 190, 180, 0.35);
+    backdrop-filter: blur(15px);
+    padding: 100px 11%;
+    min-height: 600px;
+}
+
+.details h2 {
+    text-align: center;
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 65px;
+}
+
+.details h3 {
+    text-align: center;
+    font-size: 19px;
+    margin-bottom: 45px;
+}
+
+.detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+    font-size: 21px;
+    color: #eee;
+}
+
+.hot {
+    color: #ff9999;
+}
+
+.cold {
+    color: #75baff;
+}
+
+.line {
+    height: 2px;
+    background: white;
+    margin-top: 100px;
+}
+
+@media(max-width: 600px) {
+
+    body {
+        padding: 0;
+    }
+
+    .weather {
+        min-height: 100vh;
+    }
+
+    header {
+        padding: 25px 18px;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    .search {
+        width: 170px;
+    }
+
+    .main-weather {
+        padding: 130px 15px 90px;
+        gap: 10px;
+    }
+
+    .temperature {
+        font-size: 85px;
+    }
+
+    .location h1 {
+        font-size: 28px;
+    }
+
+    .location p {
+        font-size: 10px;
+    }
+
+    .cloud {
+        font-size: 35px;
+    }
+
+    .details {
+        padding: 75px 8%;
+    }
+
+    .details h3 {
+        font-size: 13px;
+    }
+
+    .detail {
+        font-size: 16px;
+    }
+}
+
+
+ 
